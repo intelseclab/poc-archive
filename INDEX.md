@@ -1,6 +1,6 @@
 # POC Archive — Index
 
-> Last updated: 2026-11-30 15:31:48
+> Last updated: 2026-11-30 23:00:55
 
 ---
 
@@ -766,10 +766,11 @@
 | 2026-11-27 | 2026-09-01 | [cve-2026-82329-jfrog-artifactory](./pocs/web/2026-11-27_cve-2026-82329-jfrog-artifactory/) | `web` | CVE-2026-82329 | Critical | jfrog, artifactory, jfrog-access, auth-bypass, CWE-287, jwt, unauthenticated, admin-token, docker-lab, cisa-kev | Weaponized (forges a join JWT, mints an admin token, and reads admin-only endpoints in a live lab) |
 | 2026-11-27 | 2026-07-10 (upstream commit 4e113407f8c51e76632327665f7ae4d8a24e84a2, "feat: initial commit"; the repository was last pushed 2026-07-12) | [cve-2026-9558-mautic-ssti](./pocs/web/2026-11-27_cve-2026-9558-mautic-ssti/) | `web` | CVE-2026-9558 / GHSA-9fx4-7cmj-47vg / CWE-1336 | Critical | mautic, twig, ssti, cwe-1336, php, theme-upload, email-builder, rce, privilege-escalation | Weaponized (a working malicious theme package plus a documented end-to-end run; exploitation is driven manually through the Mautic UI) |
 | 2026-11-28 | 2026-11-23 | [cve-2026-129243-geoserver-preauth-chain](./pocs/web/2026-11-28_cve-2026-129243-geoserver-preauth-chain/) | `web` | CVE-2026-129243, CVE-2026-120705, CVE-2026-129245, CVE-2026-129242, CVE-2026-129244 | Critical | geoserver, pre-auth, rce, wfs, xinclude, hsqldb, deserialization, java, kev, cwe-306, cwe-611 | Weaponized |
+| 2026-11-30 | 2026-11-13 | [telegram-quickjs-widget-rce](./pocs/web/2026-11-30_telegram-quickjs-widget-rce/) | `web` | No CVE assigned — quickjs-ng issue #1910 / Telegram Desktop bot widget sandbox escape | Critical | telegram, quickjs, quickjs-ng, rce, use-after-free, sandbox-escape, bot-widget, client-side, javascript | Weaponized |
 
 ---
 
-*Total POCs: 928*
+*Total POCs: 929*
 
 ## By Category
 
@@ -780,7 +781,7 @@
 - **`misc`** — 35 entries
 - **`network`** — 165 entries
 - **`social-engineering`** — 6 entries
-- **`web`** — 551 entries
+- **`web`** — 552 entries
 
 ## Archives
 
