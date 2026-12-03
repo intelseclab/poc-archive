@@ -1,6 +1,6 @@
 # POC Archive — Index
 
-> Last updated: 2026-12-03 03:53:32
+> Last updated: 2026-12-03 21:28:19
 
 ---
 
@@ -318,6 +318,7 @@
 | 2026-11-27 | 2026-07-06 | [cve-2026-33454-camel-mail](./pocs/network/2026-11-27_cve-2026-33454-camel-mail/) | `network` | CVE-2026-33454 / CAMEL-23222 | Critical | Apache Camel, camel-mail, header injection, MIME headers, IMAP, camel-exec, RCE, CWE-1173, CWE-502, Java, Spring Boot | Weaponized |
 | 2026-11-27 | 2026-07-10 (upstream commit 6914563, "CVE-2026-40860: camel-jms JMS ObjectMessage deserialization reproducer") | [cve-2026-40860-camel-jms](./pocs/network/2026-11-27_cve-2026-40860-camel-jms/) | `network` | CVE-2026-40860 (JIRA CAMEL-23321) | Critical | RCE, Java deserialization, JMS, ActiveMQ, Artemis, Camel, ObjectMessage, gadget chain, commons-collections, CWE-502 | Weaponized (complete lab reproducer: vulnerable consumer, real broker, gadget that executes a command and a file-creation proof; not rebuilt while preparing this entry) |
 | 2026-11-27 | 2026-08-21 | [cve-2026-65400-macos-screensharing](./pocs/network/2026-11-27_cve-2026-65400-macos-screensharing/) | `network` | CVE-2026-65400 | Critical | apple, macos, screensharingd, screen-sharing, remote-management, auth-bypass, CWE-287, pre-auth, file-read, cisa-kev | PoC (working read-only root file-read primitive; write and RCE chain not implemented) |
+| 2026-12-03 | 2026-12-03 | [cve-2026-127148-codesys-cmpchannelmgr-oob](./pocs/network/2026-12-03_cve-2026-127148-codesys-cmpchannelmgr-oob/) | `network` | CVE-2026-127148 | Critical | codesys, plc, ics, ot, cmpchannelmgr, out-of-bounds-write, unauthenticated, rce, network, cwe-787 | Weaponized |
 | 2026-07-05 | 2026-05 | [cve-2026-21510-lnk-stomping-generator](./pocs/social-engineering/2026-07-05_cve-2026-21510-lnk-stomping-generator/) | `social-engineering` | CVE-2026-21510 | High | lnk-stomping, shelllink, cve-2026-21510, windows, initial-access, phishing, anti-forensics, red-team | Weaponized |
 | 2026-07-05 | 2026-05 | [cve-2026-21514-cve-2026-21510-rtf-lnk-builder](./pocs/social-engineering/2026-07-05_cve-2026-21514-cve-2026-21510-rtf-lnk-builder/) | `social-engineering` | CVE-2026-21514, CVE-2026-21510 | High | rtf, lnk, ole-object, protected-view-bypass, cve-2026-21514, cve-2026-21510, phishing, initial-access | PoC |
 | 2026-07-27 | N/A | [clickfix-cloudflare-turnstile-lure](./pocs/social-engineering/2026-07-27_clickfix-cloudflare-turnstile-lure/) | `social-engineering` | N/A (social-engineering technique, not a software vulnerability) | High | clickfix, fake-captcha, cloudflare-turnstile-lure, clipboard-injection, social-engineering, phishing, run-dialog, multilingual-lure | PoC (benign placeholder payload) |
@@ -770,7 +771,7 @@
 
 ---
 
-*Total POCs: 929*
+*Total POCs: 930*
 
 ## By Category
 
@@ -779,7 +780,7 @@
 - **`crypto`** — 3 entries
 - **`hardware`** — 9 entries
 - **`misc`** — 35 entries
-- **`network`** — 165 entries
+- **`network`** — 168 entries
 - **`social-engineering`** — 6 entries
 - **`web`** — 552 entries
 
